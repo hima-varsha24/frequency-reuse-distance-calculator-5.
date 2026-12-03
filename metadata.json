@@ -1,0 +1,6 @@
+{
+  "name": "Frequency Reuse Distance Calculator",
+  "description": "Interactive Wireless Communication calculator for Frequency Reuse Distance (D), Frequency Reuse Ratio (Q), step-by-step derivations, and hexagonal cellular network visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
